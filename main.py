@@ -2,6 +2,7 @@ import questionary
 from rock_paper_scissor import Game 
 from cassino import cassino
 from dice import Dice
+import os 
 
 
 print('''
@@ -13,6 +14,9 @@ while True:
     
     if game == "rock paper scissor":
         Game()
+    elif game == "dice":
+        os.system("clear")
+        Dice()
     elif game == 'exit':
         break
         

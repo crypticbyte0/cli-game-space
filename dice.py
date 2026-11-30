@@ -1,9 +1,49 @@
 import random 
+import readchar 
+
+def produce():
+    dice = random.randint(1 , 5)
+    return dice 
+    
+
+def appendd(listt:list , name:str):
+    assert len(listt) == 0, "need empty list"
+    num1 = produce()
+    num2 = produce()
+    print(f"{name} score : {num1} , {num2}")
+    listt.append(num1)
+    listt.append(num2)
+    return listt 
+
+
 
 def Dice():
+
     print("welcome to daizzz")
     print("-" * 100)
     print('\n')
-    print("press enter to roll the daizzz")
-
     
+    while True:
+        print("\npress enter to roll the daizzz (q to quite)")
+        key = readchar.readkey()
+        if key == readchar.key.ENTER:
+            you = []
+            computer = []
+
+            appendd(you , "your")
+            appendd(computer , "computer")
+
+        elif key == 'q':
+            print("\n\n*****************************************************************")
+            print(f"your score : {sum(you)}")
+            print(f"computers score : {sum(computer)} \n")
+
+            if sum(you) > sum(computer):
+                print("you won !!!!")
+            else:
+                print("computer won!!!")
+            break
+
+
+        
+        
