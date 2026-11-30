@@ -17,6 +17,9 @@ while True:
     elif game == "dice":
         os.system("clear")
         Dice()
+    elif game == "cassino":
+        os.system("clear")
+        cassino()
     elif game == 'exit':
         break
         
