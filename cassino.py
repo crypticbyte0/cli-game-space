@@ -59,11 +59,12 @@ def cassino():
             break
         elif not bet.isdigit():
             print("invalid input\n")
-        elif int(bet) == 0:
+        elif balance == 0:
             print("your balance is 0")
             break
         elif int(bet) > balance:
             print("bet is greater than balance")
+            print(f"your balance : {balance}")
         else:
             randomize()
             print(slots , '\n')

@@ -38,8 +38,9 @@ def Dice():
             print("\n\n*****************************************************************")
             print(f"your score : {sum(you)}")
             print(f"computers score : {sum(computer)} \n")
-
-            if sum(you) > sum(computer):
+            if sum(you) == sum(computer):
+                print("draw")
+            elif sum(you) > sum(computer):
                 print("you won !!!!")
             else:
                 print("computer won!!!")
