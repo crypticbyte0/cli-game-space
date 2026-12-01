@@ -1,6 +1,6 @@
 import random 
 import numpy as np 
- 
+from colorama import Fore 
 
 balance = 200
 slots = [['A' , 'A', 'A'], 
@@ -87,6 +87,8 @@ def cassino():
                 balance -= int(bet) 
 
             print(f"your balance : {balance} \n")
+
+
 
         
     

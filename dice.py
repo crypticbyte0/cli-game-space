@@ -1,5 +1,6 @@
 import random 
 import readchar 
+from colorama import Fore
 
 def produce():
     dice = random.randint(1 , 5)
@@ -19,7 +20,7 @@ def appendd(listt:list , name:str):
 
 def Dice():
 
-    print("welcome to daizzz")
+    print(Fore.CYAN +  "welcome to daizzz")
     print("-" * 100)
     print('\n')
     
