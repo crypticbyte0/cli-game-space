@@ -10,8 +10,11 @@
 
 --- 
 
-## how i made this 
+## libraries used 
 
-i started out with the rock paper scissor game then moved onto the dice game which was also easy. the cassino part was difficult compared to every other games 
+- colorama 
+- readchar
+- random (which is in-build)
+- os (which  is also in-build)
 
 
