@@ -8,3 +8,10 @@
 
 > good luck
 
+--- 
+
+## how i made this 
+
+i started out with the rock paper scissor game then moved onto the dice game which was also easy. the cassino part was difficult compared to every other games 
+
+
