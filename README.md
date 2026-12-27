@@ -30,7 +30,9 @@ a game where you play rock paper scissor with the computer. The score is stored 
 we do have plan to increase the number of games and bring more exicting games.
 you can expect more games comming.
 
+-----
 
+> NOTE : i used questionary library making the cli beautiful and interactive 
 
 
 
